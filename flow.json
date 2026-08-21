@@ -1,0 +1,29 @@
+{
+    "default_part": "XC7A100TCSG324-1",
+
+    "values": {
+        "top": "cache_top"
+    },
+
+    "dependencies": {
+        "sources": [
+            "cache_top.v",
+            "single_port_sram.v",
+            "cache_controller.v",
+            "frame_buffer_sram.v",
+            "vga_controller.v"
+        ],
+
+        "synth_log": "synth.log",
+        "pack_log": "pack.log"
+    },
+
+    "XC7A100TCSG324-1": {
+        "default_target": "bitstream",
+
+        "dependencies": {
+            "build_dir": "build/xc7a100t_cache",
+            "xdc": "arty.xdc"
+        }
+    }
+}

@@ -1,0 +1,54 @@
+{
+    "/home/cl4/f4pga-examples/xc7/sram/cache_top.v": {
+        "synth": 3884291191
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache": {
+        "synth": 0,
+        "place": 0
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/arty.xdc": {
+        "synth": 4292313018
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache/cache_top.eblif": {
+        "fasm": 2399570885,
+        "pack": 2399570885,
+        "place": 2399570885,
+        "place_constraints": 2399570885,
+        "ioplace": 2399570885,
+        "route": 2399570885
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache/xc7a100t_test_sdc.sdc": {
+        "pack": 3214086248,
+        "place": 3214086248,
+        "route": 3214086248,
+        "fasm": 3214086248
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache/cache_top.net": {
+        "fasm": 3268467893,
+        "ioplace": 3268467893,
+        "place_constraints": 3268467893
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache/cache_top.ioplace": {
+        "place_constraints": 2794402473,
+        "place": 2794402473
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache/cache_top.preplace": {
+        "place": 2794402473
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache/cache_top.place": {
+        "fasm": 1103698375,
+        "route": 1103698375
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache/cache_top.route": {
+        "fasm": 24713702
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache/cache_top_fasm_extra.fasm": {
+        "fasm": 1
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache/cache_top.fasm": {
+        "bitstream": 2883327009
+    },
+    "/home/cl4/f4pga-examples/xc7/sram/build/xc7a100t_cache/cache_top.bit": {
+        "__target": 192706864
+    }
+}
